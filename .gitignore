@@ -1,0 +1,70 @@
+# ===================================================================
+# Python section
+# ===================================================================
+
+# Byte-compiled / optimized / C extensions
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+parts/
+sdist/
+var/
+wheels/
+*.whl
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+.tox/
+
+# ===================================================================
+# IDEs and Editors section
+# ===================================================================
+
+# VS Code
+.vscode/
+
+
+
+# ===================================================================
+# Testing and Coverage section
+# ===================================================================
+
+# Pytest
+.pytest_cache/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+
+# ===================================================================
+# Miscellaneous
+# ===================================================================
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+
+# ===================================================================
+# Logs of running tests
+# ===================================================================
+runs/
+videos/
