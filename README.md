@@ -61,14 +61,14 @@ env.close()
 
 ### 1. Incremental Four-Rooms (MiniGrid)
 
-![render of the Incremental Four-Rooms Environment](media/incremental_four_room.gif)
+<img src="media/incremental_four_room.gif" alt="GIF of the Incremental Four-Rooms Environment" width="500"/>
 
 **Description:**
 This is a grid-world environment based on the classic four-room layout. The agent's goal is to navigate from a starting position to a goal, potentially through narrow openings connecting the rooms. This implementation includes the ability to initialize the agent from each of the rooms and set a goal in any place in the environment. It is designed to test a continual learning agent's learning, exploration, and planning capabilities.
 
 **References:**
-*   **Original Paper:** `Knowledge Retention in Continual Model-Based Reinforcement Learning` - [Link to paper]([https://openreview.net/pdf?id=DiqeZY27XK])
-*   **Original Code:** `YixiangSun/drago` - [Link to Code Repository]([https://github.com/YixiangSun/drago])
+*   **Original Paper:** `Knowledge Retention in Continual Model-Based Reinforcement Learning` - [Link to paper](https://openreview.net/pdf?id=DiqeZY27XK)
+*   **Original Code:** `YixiangSun/drago` - [Link to Code Repository](https://github.com/YixiangSun/drago)
 
 ---
 
