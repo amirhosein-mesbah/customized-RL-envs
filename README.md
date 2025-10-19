@@ -60,8 +60,9 @@ env.close()
 ## Implemented Environments
 
 ### 1. Incremental Four-Rooms (MiniGrid)
-
-<img src="media/incremental_four_room.gif" alt="GIF of the Incremental Four-Rooms Environment" width="500"/>
+<p align="center">
+<img src="media/incremental_four_room.gif" alt="GIF of the Incremental Four-Rooms Environment" width="400"/>
+</p>
 
 **Description:**
 This is a grid-world environment based on the classic four-room layout. The agent's goal is to navigate from a starting position to a goal, potentially through narrow openings connecting the rooms. This implementation includes the ability to initialize the agent from each of the rooms and set a goal in any place in the environment. It is designed to test a continual learning agent's learning, exploration, and planning capabilities.
